@@ -1,6 +1,11 @@
 # Changelog
 
 
+## [v0.12.11] - 2026-12-08
+
+- chore(deps): bump actions/deploy-pages from 4 to 5 (#29) (42793a9)
+
+
 ## [v0.12.10] - 2026-12-08
 
 - chore(deps): bump actions/checkout from 4 to 7 (#30) (db4ae28)
