@@ -4,6 +4,13 @@
 ## [v0.12.9] - 2026-12-08
 
 - ci: add org security workflow (#18) (ba1dee1)
+- chore: release v0.12.9 [skip ci] (898d96f)
+- chore(deps): bump actions/github-script from 7 to 9 (#31) (c912d26)
+
+
+## [v0.12.9] - 2026-12-08
+
+- ci: add org security workflow (#18) (ba1dee1)
 
 
 ## [v0.12.8] - 2026-10-27
