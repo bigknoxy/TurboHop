@@ -1,6 +1,11 @@
 # Changelog
 
 
+## [v0.12.10] - 2026-12-08
+
+- chore(deps): bump actions/checkout from 4 to 7 (#30) (db4ae28)
+
+
 ## [v0.12.9] - 2026-12-08
 
 - ci: add org security workflow (#18) (ba1dee1)
