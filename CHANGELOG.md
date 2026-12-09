@@ -1,6 +1,11 @@
 # Changelog
 
 
+## [v0.12.13] - 2026-12-09
+
+- chore(deps): bump google-github-actions/auth from 2 to 3 (#26) (dceb656)
+
+
 ## [v0.12.12] - 2026-12-09
 
 - chore(deps): bump actions/configure-pages from 4 to 6 (#27) (1430f4a)
