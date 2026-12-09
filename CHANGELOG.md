@@ -1,6 +1,11 @@
 # Changelog
 
 
+## [v0.12.12] - 2026-12-09
+
+- chore(deps): bump actions/configure-pages from 4 to 6 (#27) (1430f4a)
+
+
 ## [v0.12.11] - 2026-12-08
 
 - chore(deps): bump actions/deploy-pages from 4 to 5 (#29) (42793a9)
