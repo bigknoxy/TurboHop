@@ -1,6 +1,11 @@
 # Changelog
 
 
+## [v0.12.14] - 2026-12-13
+
+- chore(deps): bump actions/upload-pages-artifact from 3 to 5 (#36) (65ced18)
+
+
 ## [v0.12.13] - 2026-12-09
 
 - chore(deps): bump google-github-actions/auth from 2 to 3 (#26) (dceb656)
